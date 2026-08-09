@@ -8,9 +8,9 @@ app = Flask(__name__)
 CORS(app)
 
 SERVERS = [
-    "http://127.0.0.1:8001",
-    "http://127.0.0.1:8002",
-    "http://127.0.0.1:8003"
+    os.getenv("SERVER_1_URL", "http://127.0.0.1:8001"),
+    os.getenv("SERVER_2_URL", "http://127.0.0.1:8002"),
+    os.getenv("SERVER_3_URL", "http://127.0.0.1:8003")
 ]
 
 WINDOW_SIZE = 5
